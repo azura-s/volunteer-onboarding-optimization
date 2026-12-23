@@ -38,7 +38,7 @@ Measure the share of **unique form starters who receive first-shift booking conf
 | --- | --- |
 | [Full case study report (Word)](./01.%20Volunteer_Onboarding_Optimization_Case_Study.docx) | Problem and scope, journey maps, solution comparison, business rules, and pilot recommendation |
 | [Companion workbook (Excel)](./02.Volunteer_Onboarding_Optimization_Case_Study_Companion_Workbook.xlsx) | Stakeholder decisions, funnel calculations, pilot measures, prioritization, requirements, acceptance criteria, and UAT scenarios |
-| [Case study PDF](./03.%20Volunteer_Onboarding_Optimization_Case_Study.pdf) | PDF version of the case study materials |
+| [Case study PDF](./03.%20Volunteer_Onboarding_Optimization_Case_Study_Summary.pdf) | PDF version of the case study materials |
 
 ## About this case study
 
